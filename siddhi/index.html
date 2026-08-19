@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en"><head><script>window["__codeletBootstrap__"]=JSON.parse('{"A":"A","B":"20260819-05-5fffd6c","C":{"Abril Fatface":"YACgEZbkUVE,0","Alfa Slab One":"YACgEYS9sJU,0","Anton":"YACgEcYqQ-A,0","Archivo":"YAHO2-t-jNE,0","Arial":"YAGyDvJ_4Ts,0","Bebas Neue":"YACgESME5ew,0","Bricolage Grotesque":"YAFyMcdwzpc,0","Canva Sans":"YAFLd8sKbwc,2","Caveat":"YALBs2ploWQ,0","Comic Sans MS":"YAHO2VMiyZo,0","Cormorant Garamond":"YAFdJhX-538,0","Courier New":"YAGzXiGs0_8,0","DM Sans":"YAD1aU3sLnI,0","DM Serif Display":"YAD1aYG82rc,0","Forum":"YACgEcnnqB4,0","Fraunces":"YAEul-FRQw4,0","Georgia":"YAGzXkO0pEM,0","Helvetica Neue":"YAFcf6CtJfI,0","Impact":"YAFcfnjI7Vk,0","Inter":"YAFdJvSyp_k,3","Iowan Old Style":"YAGNIFa8j9o,0","Jacques Francois":"YAHO2a5g66Q,0","JetBrains Mono":"YAFdJksXcAk,0","Libre Baskerville":"YACgEUFdPdA,0","Manrope":"YAHO2b2feC4,0","Merriweather":"YACgEXvHxxs,0","Montserrat":"YADLjI9qxTA,0","Nunito":"YACgEX8C5Gg,0","Oleo Script":"YACgEQQ14jI,0","Phantom Sans":"YAHO2E8Pb88,0","Playfair Display":"YACgEYmuCJE,0","Poppins":"YAFdJjbTu24,1","Press Start 2P":"YAFyGr-8pmQ,0","Quicksand":"YADWjpfPmdk,0","Raleway":"YACgEVg3xZg,0","Segoe UI":"YAHNdRD1Klw,0","Source Sans 3":"YAG4lO1Mj10,0","Spectral":"YAHO2rVUHIM,0","Times New Roman":"YAGzXW3gftg,0","Times":"YAGzXW3gftg,0","Ubuntu":"YACgERDU--Q,0","Work Sans":"YAGXhLOKv44,0","Yellowtail":"YACgEYG4kG4,0","ui-monospace":"YADlN8CFZ8Q,0","ui-sans-serif":"YACkoN-xg4g,0"}}');</script><script src="/_sdk/7949ff62d67710d5.telemetry_sdk.js" integrity="sha512-KIvXA82Di44YY/RH9/63A9MuTuavYgDFG8PfErJn7Wli4K0LAOk+coo/aPXk3+ZNL96nHh9VYD4PE+fLes+laQ=="></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>The Curated Co. — Little things. Very you.</title>
+  <link rel="icon" type="image/png" href="logo.png">
+  <script src="https://cdn.tailwindcss.com/3.4.17"></script>
+  <script src="https://cdn.jsdelivr.net/npm/lucide@0.263.0/dist/umd/lucide.min.js"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Manrope:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <style>
+    :root{--espresso:#4A3428;--cream:#F8F5EF;--sand:#D8C8B6;--sage:#8E9A82;--terra:#C97C5D}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--espresso);font-family:Inter,sans-serif;font-size:20px;line-height:1.6}
+    button,a,input,textarea,select{font:inherit} button{cursor:pointer}.editorial{font-family:"Cormorant Garamond",serif}.functional{font-family:Manrope,sans-serif}
+    .nav-link{font:700 10px Manrope,sans-serif;letter-spacing:.12em}.nav-link:hover,.text-link:hover{opacity:.58}
+    .app-view{display:none;animation:enter .45s ease both}.app-view.active{display:block}@keyframes enter{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+    .paper-grid{background-image:linear-gradient(rgba(74,52,40,.055) 1px,transparent 1px),linear-gradient(90deg,rgba(74,52,40,.055) 1px,transparent 1px);background-size:28px 28px}
+    .btn-dark{background:var(--espresso);color:var(--cream);transition:transform .2s,background .2s}.btn-dark:hover{background:#6a4b3b;transform:translateY(-2px)}
+    .btn-line{border:1px solid var(--espresso);transition:.2s}.btn-line:hover{background:var(--espresso);color:var(--cream)}
+    .photo{width:100%;height:100%;object-fit:cover}.card-img{overflow:hidden;background:var(--sand)}.card-img img{transition:transform .5s ease}.product-card:hover .card-img img{transform:scale(1.055)}
+    .product-card{border-top:1px solid rgba(74,52,40,.25);padding-top:12px}.muted{opacity:.48;filter:saturate(.5)}
+    .art{aspect-ratio:1;background:linear-gradient(135deg,#eadfce,#c9b39d);display:flex;align-items:center;justify-content:center;position:relative;overflow:hidden}
+    .art:before{content:"";position:absolute;width:72%;height:72%;border:1px solid rgba(74,52,40,.26);border-radius:50%;transform:rotate(-15deg)}
+    .art b{font:700 20px Manrope,sans-serif;letter-spacing:.08em;text-align:center;z-index:1;max-width:75%}.sticker-art{background:#eee5d8}.sticker-art:after{content:"+";position:absolute;font-size:70px;font-family:"Cormorant Garamond";opacity:.15}
+    .badge{font:800 9px Manrope,sans-serif;letter-spacing:.1em;padding:6px 8px;background:var(--terra);color:white}.tag{font:700 9px Manrope,sans-serif;letter-spacing:.13em}
+    .drawer{transform:translateX(105%);transition:transform .35s cubic-bezier(.2,.7,.2,1)}.drawer.open{transform:none}.overlay{opacity:0;pointer-events:none;transition:.25s}.overlay.open{opacity:1;pointer-events:auto}
+    .search-panel{display:none}.search-panel.open{display:block}.reveal{animation:enter .55s ease both}
+    .filter.active{background:var(--espresso);color:var(--cream)}.filter{border:1px solid rgba(74,52,40,.35);padding:8px 13px;font:700 10px Manrope,sans-serif;letter-spacing:.1em;transition:.2s}
+    input,textarea,select{background:transparent;border:0;border-bottom:1px solid rgba(74,52,40,.45);border-radius:0;padding:11px 0;width:100%;outline:none}input:focus,textarea:focus,select:focus{border-color:var(--espresso);box-shadow:0 2px 0 var(--espresso)}
+    @media(max-width:767px){.desktop-nav{display:none}.mobile-only{display:block}.hero-copy{padding:48px 24px;align-items:center;text-align:center}.hero-copy .max-w-sm{margin-left:auto;margin-right:auto}.hero-copy .flex{justify-content:center}.hero-copy h1{font-size:72px!important;line-height:.88}.hero-media{min-height:350px}.cart-width{width:min(100%,430px)}}
+    @media(min-width:768px){.mobile-only{display:none}.hero-grid{grid-template-columns:1.02fr .98fr}.cart-width{width:430px}}
+  </style>
+  <script src="/_sdk/0e8d3a91e1c6f495.data_sdk.js" type="text/javascript" integrity="sha512-c00oDoGjsMgluCLLEyVl3suwEkgjOGGplVFbsilUoBg4aMKNmsL3mwsc9r0dPn95qiSZyjBousQXgROkAW7p/w=="></script>
+  <script src="/_sdk/eba18683f23e5798.resizing_sdk.js" type="text/javascript" integrity="sha512-E0UWUllhwPXaNJtjyTKXWKrIE+FruPfFpO4mRmMDP2LI+U9bOizy5npCq6xx/JyWcvSK7D3TFf2wFR2Mha9kbA=="></script>
+ </head>
+ <body data-template-id="__page-root" class="w-full" style="background: rgb(248, 245, 239);">
+  <header class="sticky top-0 z-40 border-b border-[#4A3428]/15 bg-[#F8F5EF]/95 backdrop-blur">
+   <div class="mx-auto flex max-w-[1440px] items-center justify-between px-5 py-3 md:px-10"><button type="button" onclick="go('home')" class="flex items-center gap-3 text-left" aria-label="Go to home"> <img data-template-id="brand-logo" loading="lazy" class="canva-image h-11 w-11 rounded-full object-cover" src="logo.png" alt="The Curated Co. CC monogram logo"> <span data-template-id="brand-wordmark" class="canva-text functional hidden text-[11px] font-extrabold tracking-[.14em] sm:block" style="color: rgb(74, 52, 40); font-family: Manrope; font-weight: 800; font-style: normal; font-size: 20px;">THE CURATED CO.</span> </button>
+    <nav class="desktop-nav flex items-center gap-7" aria-label="Main navigation"><button data-template-id="nav-shop" class="canva-text nav-link" onclick="go('shop')" style="color: rgb(74, 52, 40); font-family: Manrope; font-weight: 700; font-style: normal; font-size: 20px;">SHOP</button> <button data-template-id="nav-stickers" class="canva-text nav-link" onclick="go('stickers')" style="color: rgb(74, 52, 40); font-family: Manrope; font-weight: 700; font-style: normal; font-size: 20px;">STICKERS</button> <button data-template-id="nav-keychains" class="canva-text nav-link" onclick="go('keychains')" style="color: rgb(74, 52, 40); font-family: Manrope; font-weight: 700; font-style: normal; font-size: 20px;">KEYCHAINS</button> <button data-template-id="nav-curating" class="canva-text nav-link" onclick="go('curating')" style="color: rgb(74, 52, 40); font-family: Manrope; font-weight: 700; font-style: normal; font-size: 20px;">CURATING FOR YOU</button> <button data-template-id="nav-about" class="canva-text nav-link" onclick="go('about')" style="color: rgb(74, 52, 40); font-family: Manrope; font-weight: 700; font-style: normal; font-size: 20px;">ABOUT</button>
+    </nav>
+    <div class="flex items-center gap-1"><button class="p-2.5" onclick="toggleSearch(true)" aria-label="Search collection"><i data-lucide="search" class="h-4 w-4"></i></button> <button class="relative p-2.5" onclick="toggleCart(true)" aria-label="Open shopping bag"><i data-lucide="shopping-bag" class="h-4 w-4"></i><span id="cart-count" class="absolute right-0 top-0 hidden h-4 min-w-4 rounded-full bg-[#C97C5D] px-1 text-center text-[10px] leading-4 text-white"></span></button> <button class="mobile-only p-2.5" onclick="toggleMobile()" aria-label="Open menu"><i data-lucide="menu" class="h-5 w-5"></i></button>
+    </div>
+   </div>
+   <nav id="mobile-menu" class="mobile-only hidden border-t border-[#4A3428]/15 px-6 py-5" aria-label="Mobile navigation">
+    <div class="grid gap-4"><button class="nav-link text-left" onclick="go('shop');toggleMobile()">SHOP</button><button class="nav-link text-left" onclick="go('stickers');toggleMobile()">STICKERS</button><button class="nav-link text-left" onclick="go('keychains');toggleMobile()">KEYCHAINS</button><button class="nav-link text-left" onclick="go('curating');toggleMobile()">CURATING FOR YOU</button><button class="nav-link text-left" onclick="go('about');toggleMobile()">ABOUT</button>
+    </div>
+   </nav>
+  </header>
+  <main>
+   <section id="home" class="app-view active">
+    <div class="hero-grid grid min-h-[620px]">
+     <div class="hero-copy paper-grid col-span-full flex flex-col items-center justify-center px-7 py-20 text-center md:px-16 lg:px-24">
+      <p data-template-id="hero-kicker" class="canva-text functional mb-6 text-[10px] font-bold tracking-[.18em]" style="color: rgb(142, 154, 130); font-family: Manrope; font-weight: 700; font-style: normal; font-size: 20px;">YOUR VIBES &amp; AESTHETIC, CURATED.</p>
+      <h1 data-template-id="hero-title" class="canva-text editorial max-w-xl text-[76px] font-semibold leading-[.78] tracking-[-.055em] md:text-[112px]" style="color: rgb(74, 52, 40); font-weight: 600; font-style: normal; font-size: 40px; line-height: 0.8;">LITTLE THINGS.
+VERY YOU.</h1>
+      <p data-template-id="hero-copy" class="canva-text mt-8 max-w-sm text-sm leading-7" style="color: rgb(74, 52, 40); font-weight: 400; font-style: normal; font-size: 20px; line-height: 1.7;">Laptop stickers &amp; keychains curated for every version of you.</p>
+      <div class="mt-9 flex flex-col gap-3 sm:flex-row"><button data-template-id="hero-shop" class="canva-button btn-dark px-6 py-4 functional text-[10px] font-bold tracking-[.14em]" onclick="go('shop')" style="background: rgb(74, 52, 40); color: rgb(248, 245, 239); font-family: Manrope; font-weight: 700; font-style: normal; font-size: 20px;">SHOP THE COLLECTION</button> <button data-template-id="hero-curate" class="canva-button btn-line px-6 py-4 functional text-[10px] font-bold tracking-[.14em]" onclick="go('curating')" style="background: transparent; color: rgb(74, 52, 40); font-family: Manrope; font-weight: 700; font-style: normal; font-size: 20px;">CURATE SOMETHING FOR ME</button>
+      </div>
+     </div>
+    </div>
+    <section class="mx-auto max-w-6xl px-6 py-24 text-center md:py-32">
+     <p class="tag mb-5 text-[#8E9A82]">THE CURATED POINT OF VIEW</p>
+     <h2 data-template-id="intro-title" class="canva-text editorial text-5xl font-semibold leading-none md:text-7xl" style="color: rgb(74, 52, 40); font-weight: 600; font-style: normal; font-size: 24px;">CURATED, NOT RANDOM.</h2>
+     <p data-template-id="intro-copy" class="canva-text mx-auto mt-8 max-w-xl leading-8" style="color: rgb(74, 52, 40); font-weight: 400; font-style: normal; font-size: 20px; line-height: 1.8;">Every piece is chosen to match a mood, a personality, a memory — or simply a very specific kind of vibe.</p>
+    </section>
+    <section class="bg-[#D8C8B6] px-6 py-20 md:px-10">
+     <div class="mx-auto max-w-7xl">
+      <div class="mb-10 flex items-end justify-between">
+       <div>
+        <p class="tag mb-3">YOUR KIND OF VIBE</p>
+        <h2 data-template-id="category-title" class="canva-text editorial text-5xl font-semibold md:text-6xl" style="color: rgb(74, 52, 40); font-weight: 600; font-style: normal; font-size: 30px;">FIND YOUR VIBE.</h2>
+       </div><button class="hidden text-link functional text-[10px] font-bold tracking-[.12em] md:block" onclick="go('shop')">SHOP ALL →</button>
+      </div>
+      <div class="grid gap-5 md:grid-cols-3">
+       <article class="group">
+        <div class="card-img aspect-[4/5]">
+         <img data-template-id="category-sticker-image" loading="lazy" class="canva-image photo" src="https://images.pexels.com/photos/30101191/pexels-photo-30101191.jpeg" alt="Colorful cartoon stickers spilling from an envelope">
+        </div>
+        <p class="tag mt-4">LAPTOP STICKERS · F1 / MEMES</p>
+        <h3 class="editorial mt-2 text-3xl">Small pieces of personality.</h3><button class="text-link mt-4 functional text-[10px] font-bold tracking-[.12em]" onclick="go('stickers')">FIND STICKERS →</button>
+       </article>
+       <article class="group">
+        <div class="card-img aspect-[4/5]">
+         <img data-template-id="category-keychain-image" loading="lazy" class="canva-image photo" src="https://images.pexels.com/photos/1194036/pexels-photo-1194036.jpeg" alt="Close-up of cute toy keychains hanging on a string with bright bokeh lights in the background.">
+        </div>
+        <p class="tag mt-4">KEYCHAINS · THREE FINISHES</p>
+        <h3 class="editorial mt-2 text-3xl">Carry your vibe.</h3><button class="text-link mt-4 functional text-[10px] font-bold tracking-[.12em]" onclick="go('keychains')">FIND KEYCHAINS →</button>
+       </article>
+       <article class="group">
+        <div class="card-img aspect-[4/5]">
+         <img data-template-id="category-custom-image" loading="lazy" class="canva-image photo" src="https://images.pexels.com/photos/11210134/pexels-photo-11210134.jpeg" alt="Stylish arrangement of a leather bag with beautifully wrapped gifts featuring wax seals, showcasing elegance and retro charm.">
+        </div>
+        <p class="tag mt-4">PERSONALISED / CUSTOM</p>
+        <h3 class="editorial mt-2 text-3xl">Curated just for you.</h3><button class="text-link mt-4 functional text-[10px] font-bold tracking-[.12em]" onclick="go('curating')">TELL US YOUR VIBE →</button>
+       </article>
+      </div>
+     </div>
+    </section>
+    <section class="grid md:grid-cols-2">
+     <div class="min-h-[430px]">
+      <img data-template-id="lifestyle-image" loading="lazy" class="canva-image photo" src="https://images.pexels.com/photos/9243179/pexels-photo-9243179.jpeg" alt="A set of keys with a cute keychain next to an elegant leather wallet on a white surface.">
+     </div>
+     <div class="flex min-h-[430px] flex-col justify-center bg-[#4A3428] px-8 py-16 text-[#F8F5EF] md:px-16">
+      <p class="tag mb-5 text-[#D8C8B6]">CURRENT OBSESSION</p>
+      <h2 class="editorial text-5xl leading-[.92] md:text-6xl">Everyday collectibles for every version of you.</h2>
+      <p class="mt-7 max-w-sm text-sm leading-7 text-[#F8F5EF]/80">From a laptop corner to the keys you reach for every day: find the little things that feel like you.</p>
+     </div>
+    </section>
+    <section class="relative min-h-[520px] overflow-hidden bg-[#D8C8B6]">
+     <div class="relative mx-auto flex min-h-[520px] max-w-5xl flex-col items-center justify-center px-6 text-center">
+      <p class="tag mb-5">FOR THE MAIN CHARACTER</p>
+      <h2 data-template-id="final-title" class="canva-text editorial text-6xl font-semibold leading-[.84] md:text-8xl" style="color: rgb(74, 52, 40); font-weight: 600; font-style: normal; font-size: 24px;">CURATE YOUR EVERYDAY.</h2>
+      <p data-template-id="final-copy" class="canva-text mt-6 text-sm" style="color: rgb(74, 52, 40); font-weight: 400; font-style: normal; font-size: 20px;">Find the little things that feel like you.</p>
+      <div class="mt-9 flex gap-3">
+       <button class="btn-dark px-6 py-4 functional text-[10px] font-bold tracking-[.14em]" onclick="go('shop')">SHOP THE COLLECTION</button><button class="btn-line px-6 py-4 functional text-[10px] font-bold tracking-[.14em]" onclick="go('curating')">CURATING FOR YOU</button>
+      </div>
+     </div>
+    </section>
+   </section>
+   <section id="shop" class="app-view">
+    <div class="mx-auto max-w-7xl px-6 py-14 md:px-10">
+     <p class="tag mb-3 text-[#8E9A82]">THE WHOLE EDIT</p>
+     <h1 class="editorial text-6xl font-semibold md:text-8xl">Find your vibe.</h1>
+     <div class="mt-10 flex flex-wrap gap-2" id="shop-filters"></div>
+     <div id="shop-grid" class="mt-9 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4"></div>
+    </div>
+   </section>
+   <section id="stickers" class="app-view">
+    <div class="mx-auto max-w-7xl px-6 py-14 md:px-10">
+     <p class="tag mb-3 text-[#8E9A82]">LAPTOP STICKERS</p>
+     <h1 class="editorial text-6xl font-semibold md:text-8xl">Stick with your vibe.</h1>
+     <div class="mt-10 grid border-y border-[#4A3428]/25 md:grid-cols-3">
+      <div class="p-5">
+       <p class="tag">1 STICKER</p>
+       <p class="editorial mt-2 text-4xl">₹15</p>
+      </div>
+      <div class="border-[#4A3428]/25 p-5 md:border-x">
+       <p class="tag">4 STICKERS</p>
+       <p class="editorial mt-2 text-4xl">₹49</p>
+      </div>
+      <div class="p-5">
+       <p class="tag">10 STICKERS</p>
+       <p class="editorial mt-2 text-4xl">₹99</p>
+      </div>
+     </div>
+     <p class="mt-4 text-sm">Bundle pricing is applied automatically in your bag.</p>
+     <div class="mt-9 flex flex-wrap gap-2" id="sticker-filters"></div>
+     <div id="sticker-grid" class="mt-9 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-5"></div>
+     <div class="mt-20 border border-[#4A3428]/25 bg-[#D8C8B6] p-8 text-center md:p-12">
+      <span class="editorial text-5xl">＋</span>
+      <h2 class="editorial mt-3 text-4xl">Want something you like?</h2>
+      <p class="mt-3">Can't find the sticker you're looking for?</p><button class="btn-dark mt-6 px-6 py-4 functional text-[10px] font-bold tracking-[.14em]" onclick="go('curating')">REQUEST A STICKER</button>
+     </div>
+    </div>
+   </section>
+   <section id="keychains" class="app-view">
+    <div class="mx-auto max-w-7xl px-6 py-14 md:px-10">
+     <p class="tag mb-3 text-[#8E9A82]">KEYCHAINS</p>
+     <h1 class="editorial text-6xl font-semibold md:text-8xl">Carry your vibe.</h1>
+     <div class="mt-10 flex flex-wrap gap-2" id="keychain-filters"></div>
+     <div id="keychain-grid" class="mt-9 grid grid-cols-2 gap-x-4 gap-y-10 md:grid-cols-4"></div>
+     <div class="mt-20 border border-[#4A3428]/25 bg-[#D8C8B6] p-8 text-center md:p-12">
+      <span class="editorial text-5xl">＋</span>
+      <h2 class="editorial mt-3 text-4xl">Want something you like?</h2>
+      <p class="mt-3">Can't find the one you're looking for?</p><button class="btn-dark mt-6 px-6 py-4 functional text-[10px] font-bold tracking-[.14em]" onclick="go('curating')">REQUEST A KEYCHAIN</button>
+     </div>
+    </div>
+   </section>
+   <section id="product" class="app-view">
+    <div id="product-detail" class="mx-auto max-w-5xl px-6 py-14 md:px-10"></div>
+   </section>
+   <section id="curating" class="app-view">
+    <div class="mx-auto max-w-6xl px-6 py-14 md:px-10">
+     <div class="grid gap-12 md:grid-cols-[.8fr_1.2fr]">
+      <div>
+       <p class="tag mb-4 text-[#8E9A82]">A LITTLE MORE PERSONAL</p>
+       <h1 data-template-id="curate-title" class="canva-text editorial text-6xl font-semibold leading-[.86] md:text-8xl" style="color: rgb(74, 52, 40); font-weight: 600; font-style: normal; font-size: 32px;">CURATING FOR YOU</h1>
+       <p data-template-id="curate-copy" class="canva-text mt-7 max-w-sm leading-8" style="color: rgb(74, 52, 40); font-weight: 400; font-style: normal; font-size: 20px; line-height: 1.8;">Can't find exactly what you're looking for? Tell us your vibe. We'll curate it for you.</p>
+       <p class="mt-10 border-l-2 border-[#8E9A82] pl-4 text-sm leading-7">Custom pricing — we'll confirm on WhatsApp.</p>
+      </div>
+      <form id="request-form" class="bg-[#D8C8B6] p-7 md:p-10">
+       <h2 class="editorial text-4xl">Tell us your vibe.</h2>
+       <div class="mt-8 grid gap-7">
+        <div>
+         <label data-template-id="request-label" class="canva-text functional text-[10px] font-bold tracking-[.12em]" for="request-text" style="color: rgb(74, 52, 40); font-family: Manrope; font-weight: 700; font-style: normal; font-size: 20px;">WHAT ARE YOU LOOKING FOR?</label><textarea id="request-text" rows="3" placeholder="Tell us what you're looking for..." required=""></textarea>
+        </div>
+        <div>
+         <label class="functional text-[10px] font-bold tracking-[.12em]" for="request-category">CHOOSE CATEGORY</label><select id="request-category"><option>STICKERS</option><option>SILICONS — ₹99</option><option>METAL DISKS — ₹119</option><option>ELITE METALS — ₹149</option><option>CUSTOM</option></select>
+        </div>
+        <div>
+         <label class="functional text-[10px] font-bold tracking-[.12em]" for="request-vibe">TELL US YOUR VIBE <span class="font-normal">(OPTIONAL)</span></label><textarea id="request-vibe" rows="2" placeholder="Describe your aesthetic, character, interest or vibe..."></textarea>
+        </div>
+        <div class="grid gap-7 md:grid-cols-2">
+         <div>
+          <label class="functional text-[10px] font-bold tracking-[.12em]" for="request-name">NAME</label><input id="request-name" required="" placeholder="Enter your name">
+         </div>
+         <div>
+          <label class="functional text-[10px] font-bold tracking-[.12em]" for="request-phone">PHONE NUMBER</label><input id="request-phone" type="tel" required="" placeholder="10-digit mobile number">
+         </div>
+        </div><button data-template-id="request-button" class="canva-button btn-dark mt-2 px-6 py-4 functional text-[10px] font-bold tracking-[.14em]" type="submit" style="background: rgb(74, 52, 40); color: rgb(248, 245, 239); font-family: Manrope; font-weight: 700; font-style: normal; font-size: 20px;">SEND REQUEST ON WHATSAPP</button>
+       </div>
+      </form>
+     </div>
+    </div>
+   </section>
+   <section id="about" class="app-view">
+    <div class="mx-auto max-w-6xl px-6 py-14 md:px-10">
+     <div class="grid gap-10 md:grid-cols-2">
+      <div class="md:pt-12">
+       <p class="tag mb-5 text-[#8E9A82]">THE CURATED CO.</p>
+       <h1 data-template-id="about-title" class="canva-text editorial text-6xl font-semibold leading-[.86] md:text-8xl" style="color: rgb(74, 52, 40); font-weight: 600; font-style: normal; font-size: 32px;">WHY WE CURATE.</h1>
+       <div data-template-id="about-copy" class="canva-text mt-10 max-w-md whitespace-pre-line text-base leading-8" style="color: rgb(74, 52, 40); font-weight: 400; font-style: normal; font-size: 20px; line-height: 1.8;">The Curated Co. started with a simple idea:
+
+Everyday objects don't have to feel ordinary.
+
+A laptop, a notebook, a tote bag, a set of keys — they're all little pieces of your everyday life.
+
+So we curate small, thoughtful pieces that help you make them feel a little more like you.</div>
+       <p data-template-id="about-tagline" class="canva-text editorial mt-10 text-3xl" style="color: rgb(74, 52, 40); font-weight: 600; font-style: normal; font-size: 20px;">Your Vibes &amp; Aesthetic, Curated.</p>
+      </div>
+      <div class="min-h-[520px]">
+       <img data-template-id="about-image" loading="lazy" class="canva-image photo" src="https://images.pexels.com/photos/14807516/pexels-photo-14807516.jpeg" alt="Artistic desk setup with planner, coffee mug, and desk organisers">
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="checkout" class="app-view">
+    <div class="mx-auto max-w-6xl px-6 py-14 md:px-10">
+     <div class="mb-8 flex items-center justify-between border-b border-[#4A3428]/20 pb-4">
+      <div>
+       <p class="tag text-[#8E9A82]">CHECKOUT</p>
+       <h1 class="editorial mt-1 text-5xl font-semibold md:text-7xl">Complete your order.</h1>
+      </div>
+      <button class="text-link functional text-[10px] font-bold tracking-[.12em]" onclick="go('shop')">← BACK TO SHOP</button>
+     </div>
+     <div id="checkout-container" class="grid gap-10 lg:grid-cols-[1fr_1.3fr] items-start">
+      <div class="border border-[#4A3428]/20 bg-[#F8F5EF] p-6 md:p-8">
+       <div class="flex items-center justify-between border-b border-[#4A3428]/20 pb-4">
+        <h2 class="editorial text-3xl">Your Bag</h2>
+        <button class="tag text-[#C97C5D] underline" onclick="toggleCart(true)">EDIT BAG</button>
+       </div>
+       <div id="checkout-items" class="max-h-[380px] overflow-y-auto py-4"></div>
+       <div class="border-t border-[#4A3428]/20 pt-4">
+        <div class="flex justify-between functional text-base font-bold">
+         <span>TOTAL</span>
+         <span id="checkout-total">₹0</span>
+        </div>
+        <div id="checkout-bundle-note" class="mt-2 text-xs leading-5 text-[#8E9A82]"></div>
+       </div>
+      </div>
+      <form id="checkout-form" onsubmit="submitOrder(event)" class="bg-[#D8C8B6] p-7 md:p-10">
+       <h2 class="editorial text-4xl">Customer & Delivery Details</h2>
+       <div class="mt-8 grid gap-6">
+        <div>
+         <p class="tag mb-3 text-[#4A3428]/70">CUSTOMER DETAILS</p>
+         <div class="grid gap-4">
+          <div>
+           <label class="functional text-[10px] font-bold tracking-[.12em]" for="checkout-name">NAME *</label>
+           <input id="checkout-name" required placeholder="Enter your full name">
+          </div>
+          <div class="grid gap-4 sm:grid-cols-2">
+           <div>
+            <label class="functional text-[10px] font-bold tracking-[.12em]" for="checkout-email">EMAIL *</label>
+            <input id="checkout-email" type="email" required placeholder="name@example.com">
+           </div>
+           <div>
+            <label class="functional text-[10px] font-bold tracking-[.12em]" for="checkout-phone">PHONE *</label>
+            <input id="checkout-phone" type="tel" required placeholder="10-digit mobile number">
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="mt-2">
+         <p class="tag mb-3 text-[#4A3428]/70">DELIVERY ADDRESS</p>
+         <div class="grid gap-4">
+          <div>
+           <label class="functional text-[10px] font-bold tracking-[.12em]" for="checkout-addr1">HOUSE / FLAT / BUILDING *</label>
+           <input id="checkout-addr1" required placeholder="Flat, House no., Building, Apartment">
+          </div>
+          <div>
+           <label class="functional text-[10px] font-bold tracking-[.12em]" for="checkout-addr2">STREET / ROAD *</label>
+           <input id="checkout-addr2" required placeholder="Area, Street, Sector, Road">
+          </div>
+          <div>
+           <label class="functional text-[10px] font-bold tracking-[.12em]" for="checkout-addr3">LANDMARK / AREA (OPTIONAL)</label>
+           <input id="checkout-addr3" placeholder="Landmark (e.g. near Metro Station)">
+          </div>
+          <div class="grid gap-4 sm:grid-cols-3">
+           <div>
+            <label class="functional text-[10px] font-bold tracking-[.12em]" for="checkout-city">CITY *</label>
+            <input id="checkout-city" required placeholder="City / Town">
+           </div>
+           <div>
+            <label class="functional text-[10px] font-bold tracking-[.12em]" for="checkout-state">STATE *</label>
+            <input id="checkout-state" required placeholder="State / Province">
+           </div>
+           <div>
+            <label class="functional text-[10px] font-bold tracking-[.12em]" for="checkout-pin">PIN CODE *</label>
+            <input id="checkout-pin" required pattern="[0-9]{6}" maxlength="6" placeholder="6-digit PIN code">
+           </div>
+          </div>
+         </div>
+        </div>
+        <div class="mt-2">
+         <label class="functional text-[10px] font-bold tracking-[.12em]" for="checkout-note">ORDER NOTE <span class="font-normal">(OPTIONAL)</span></label>
+         <textarea id="checkout-note" rows="2" placeholder="Special delivery instructions, packaging notes, etc."></textarea>
+        </div>
+        <button class="btn-dark mt-2 w-full px-6 py-4 functional text-[11px] font-bold tracking-[.14em]" type="submit">
+         PLACE ORDER VIA WHATSAPP →
+        </button>
+       </div>
+      </form>
+     </div>
+    </div>
+   </section>
+  </main>
+  <footer class="bg-[#4A3428] px-6 py-14 text-[#F8F5EF] md:px-10">
+   <div class="mx-auto grid max-w-7xl gap-10 md:grid-cols-4">
+    <div>
+     <p data-template-id="footer-brand" class="canva-text functional text-sm font-extrabold tracking-[.14em]" style="color: rgb(248, 245, 239); font-family: Manrope; font-weight: 800; font-style: normal; font-size: 20px;">THE CURATED CO.</p>
+     <p data-template-id="footer-tagline" class="canva-text mt-4 max-w-[180px] text-sm leading-6 text-[#F8F5EF]/75" style="color: rgb(248, 245, 239); font-weight: 400; font-style: normal; font-size: 16px; line-height: 1.5;">Your Vibes &amp; Aesthetic, Curated.</p>
+    </div>
+    <div>
+     <p class="tag text-[#D8C8B6]">SHOP</p><button class="mt-4 block text-left text-sm" onclick="go('stickers')">Stickers</button><button class="mt-3 block text-left text-sm" onclick="go('keychains')">Keychains</button>
+    </div>
+    <div>
+     <p class="tag text-[#D8C8B6]">EXPLORE</p><button class="mt-4 block text-left text-sm" onclick="go('curating')">Curating For You</button><button class="mt-3 block text-left text-sm" onclick="go('about')">About</button>
+    </div>
+    <div>
+     <p class="tag text-[#D8C8B6]">SOCIAL</p><a class="mt-4 block text-sm" href="https://instagram.com" target="_blank" rel="noopener noreferrer">Instagram</a><button class="mt-3 block text-left text-sm" onclick="openWhatsApp('Hello The Curated Co.!')">WhatsApp</button>
+    </div>
+   </div>
+   <div class="mx-auto mt-14 max-w-7xl border-t border-[#F8F5EF]/20 pt-5 text-xs text-[#F8F5EF]/55">
+    © 2026 The Curated Co.
+   </div>
+  </footer>
+  <div id="search-overlay" class="search-panel fixed inset-0 z-50 bg-[#F8F5EF] p-6 md:p-12">
+   <div class="mx-auto max-w-4xl">
+    <div class="flex items-center justify-between">
+     <p class="tag">SEARCH THE COLLECTION</p><button class="p-2" onclick="toggleSearch(false)" aria-label="Close search"><i data-lucide="x"></i></button>
+    </div><label class="sr-only" for="search-input">Search products</label><input id="search-input" class="editorial mt-10 text-4xl md:text-6xl" placeholder="Search your vibe..." oninput="renderSearch()">
+    <div id="search-results" class="mt-10 grid grid-cols-2 gap-4 md:grid-cols-4"></div>
+   </div>
+  </div>
+  <div id="cart-overlay" class="overlay fixed inset-0 z-50 bg-[#4A3428]/35" onclick="toggleCart(false)"></div>
+  <aside id="cart-drawer" class="drawer cart-width fixed right-0 top-0 z-[60] flex h-[calc(100*min(var(--vh,1vh),1vh))] flex-col bg-[#F8F5EF] p-6 md:p-8" aria-label="Shopping bag">
+   <div class="flex items-center justify-between border-b border-[#4A3428]/20 pb-5">
+    <h2 class="editorial text-4xl">Your bag</h2><button class="p-2" onclick="toggleCart(false)" aria-label="Close bag"><i data-lucide="x"></i></button>
+   </div>
+   <div id="cart-items" class="flex-1 overflow-y-auto py-5"></div>
+   <div class="border-t border-[#4A3428]/20 pt-5">
+    <div class="mb-5 flex justify-between functional text-sm font-bold">
+     <span>SUBTOTAL</span><span id="cart-total">₹0</span>
+    </div>
+    <div id="bundle-note" class="mb-4 text-xs leading-5"></div><button data-template-id="order-button" class="canva-button btn-dark w-full px-5 py-4 functional text-[10px] font-bold tracking-[.14em]" onclick="proceedToCheckout()" style="background: rgb(74, 52, 40); color: rgb(248, 245, 239); font-family: Manrope; font-weight: 700; font-style: normal; font-size: 20px;">PROCEED TO CHECKOUT</button><button class="mt-4 w-full text-center functional text-[10px] font-bold tracking-[.12em]" onclick="toggleCart(false);go('shop')">CONTINUE SHOPPING</button>
+   </div>
+  </aside>
+  <script src="/_sdk/d97541380e824b1a.editing_sdk.js" integrity="sha512-iBVkuiyctyjmaqUwrsoYSc/nxwymdEKZMKPeBCNj6uN/7hFPTiMVeunYJjJVnUh1GNECKEyCerl7IHtlqhzSYQ=="></script>
+  <script>
+    const WHATSAPP_NUMBER = "919173937513";
+    const keychains = [
+      ["silicon-shinchan","SHINCHAN","SILICONS",99,false,"images/99/shinchan.jpeg"],
+      ["silicon-naruto","NARUTO","SILICONS",99,false,"images/99/naruto.jpeg"],
+      ["silicon-starbucks","STARBUCKS","SILICONS",99,false,"images/99/starbucks.jpeg"],
+      ["silicon-dhoni","DHONI","SILICONS",99,false,"images/99/dhoni.jpeg"],
+      ["silicon-rohit","ROHIT SHARMA","SILICONS",99,false,"images/99/rohit_sharma.jpeg"],
+      ["silicon-spiderman","SPIDERMAN","SILICONS",99,true,"images/99/spiderman.jpeg"],
+      ["silicon-jerry","JERRY","SILICONS",99,false,"images/99/jerry.jpeg"],
+      ["silicon-sukuna","SUKUNA","SILICONS",99,false,"images/99/sukuna.jpeg"],
+      ["silicon-law","LAW","SILICONS",99,false,"images/99/law.jpeg"],
+      ["silicon-luffy","LUFFY","SILICONS",99,false,"images/99/luffy.jpeg"],
+      ["metal-ace","ACE","METAL DISKS",119,false,"images/119/ace.jpeg"],
+      ["metal-arsenal","ARSENAL","METAL DISKS",119,false,"images/119/arsenal.jpeg"],
+      ["metal-realmadrid","REAL MADRID","METAL DISKS",119,false,"images/119/real_madrid.jpeg"],
+      ["metal-dhoni","DHONI","METAL DISKS",119,false,"images/119/dhoni.jpeg"],
+      ["metal-shinchan","SHINCHAN","METAL DISKS",119,false,"images/119/shinchan.jpeg"],
+      ["metal-itachi","ITACHI","METAL DISKS",119,false,"images/119/itachi.jpeg"],
+      ["metal-tendulkar","TENDULKAR","METAL DISKS",119,false,"images/119/tendulkar.jpeg"],
+      ["elite-stormbreaker","STORM BREAKER","ELITE METALS",149,false,"images/149/storm_breaker.jpeg"],
+      ["elite-gauntlet","INFINITY GAUNTLET","ELITE METALS",149,false,"images/149/infinity_guantlet.jpeg"],
+      ["elite-bike","BIKE","ELITE METALS",149,false,"images/149/bike.jpeg"],
+      ["elite-spiderman","SPIDERMAN","ELITE METALS",149,false,"images/149/spiderman.jpeg"]
+    ].map(([id,name,category,price,outOfStock=false,image=null])=>({id,name,category,price,outOfStock,image,type:"keychain"}));
+    const stickers=[...Array(15)].map((_,i)=>({id:`f1-${i+1}`,name:"F1 Sticker",category:"F1",type:"sticker",slot:String(i+1).padStart(2,"0"),image:`images/f1/${i+1}.jpeg`})).concat([...Array(15)].map((_,i)=>({id:`meme-${i+1}`,name:"Meme Sticker",category:"MEMES",type:"sticker",slot:String(i+1).padStart(2,"0"),image:`images/memes/${i+1}.jpeg`})));
+    const products=[...keychains,...stickers];
+    let cart=JSON.parse(localStorage.getItem("curated-cart")||"[]"), activeProduct=null;
+    const money=n=>"₹"+n;
+    function go(view){document.querySelectorAll(".app-view").forEach(x=>x.classList.remove("active"));const target=document.getElementById(view);if(target)target.classList.add("active");window.scrollTo({top:0,behavior:"smooth"});history.replaceState(null,"","#"+view);if(view==="shop")renderShop();if(view==="stickers")renderStickers();if(view==="keychains")renderKeychains();if(view==="product")renderProduct();if(view==="checkout")renderCheckout()}
+    function productCard(p){const stock=p.outOfStock;const visual=p.image?`<div class="card-img aspect-square"><img class="photo" src="${p.image}" alt="${p.name}" loading="lazy"></div>`:(p.type==="sticker"?`<div class="art sticker-art"><b>${p.category}<br><small>${p.slot}</small></b></div>`:`<div class="art"><b>${p.name}</b></div>`);return `<article class="product-card ${stock?"muted":""}">${stock?'<span class="badge absolute z-10">OUT OF STOCK</span>':""}<button class="block w-full text-left" onclick="openProduct('${p.id}')">${visual}</button><div class="mt-3"><p class="tag">${p.category}</p><h3 class="functional mt-1 text-[11px] font-bold tracking-[.07em]">${p.name}</h3><div class="mt-3 flex items-center justify-between"><span class="text-sm">${p.type==="sticker"?"From ₹15":money(p.price)}</span>${stock?'<span class="tag">UNAVAILABLE</span>':`<button class="text-link functional text-[9px] font-bold tracking-[.1em]" onclick="add('${p.id}')">ADD TO BAG +</button>`}</div></div></article>`}
+    function filters(target,items,fn){document.getElementById(target).innerHTML=items.map((x,i)=>`<button class="filter ${i===0?"active":""}" onclick="${fn}('${x}')">${x}</button>`).join("")}
+    function activate(btn){btn.parentElement.querySelectorAll(".filter").forEach(x=>x.classList.remove("active"));btn.classList.add("active")}
+    function renderShop(filter="ALL"){filters("shop-filters",["ALL","STICKERS","KEYCHAINS"],"shopFilter");document.getElementById("shop-grid").innerHTML=products.filter(p=>filter==="ALL"||(filter==="STICKERS"?p.type==="sticker":p.type==="keychain")).map(productCard).join("")}
+    function shopFilter(v){renderShop(v);[...document.querySelectorAll("#shop-filters .filter")].find(x=>x.textContent===v).classList.add("active")}
+    function renderStickers(filter="ALL"){filters("sticker-filters",["ALL","F1","MEMES"],"stickerFilter");document.getElementById("sticker-grid").innerHTML=stickers.filter(p=>filter==="ALL"||p.category===filter).map(productCard).join("")}
+    function stickerFilter(v){renderStickers(v);[...document.querySelectorAll("#sticker-filters .filter")].find(x=>x.textContent===v).classList.add("active")}
+    function renderKeychains(filter="ALL"){filters("keychain-filters",["ALL","SILICONS","METAL DISKS","ELITE METALS"],"keychainFilter");document.getElementById("keychain-grid").innerHTML=keychains.filter(p=>filter==="ALL"||p.category===filter).map(productCard).join("")}
+    function keychainFilter(v){renderKeychains(v);[...document.querySelectorAll("#keychain-filters .filter")].find(x=>x.textContent===v).classList.add("active")}
+    function openProduct(id){activeProduct=products.find(x=>x.id===id);go("product")}
+    function renderProduct(){let p=activeProduct;if(!p)return go("shop");const visual=p.image?`<div class="flex items-center justify-center overflow-hidden bg-[#D8C8B6]/20 border border-[#4A3428]/15"><img class="w-full h-auto max-h-[580px] object-contain" src="${p.image}" alt="${p.name}"></div>`:(p.type==="sticker"?`<div class="art sticker-art"><b>${p.category}<br><small>${p.slot}</small></b></div>`:`<div class="art"><b>${p.name}</b></div>`);document.getElementById("product-detail").innerHTML=`<button class="text-link functional text-[10px] font-bold tracking-[.12em]" onclick="go('${p.type==="sticker"?"stickers":"keychains"}')">← BACK TO COLLECTION</button><div class="mt-8 grid gap-10 md:grid-cols-2 items-start"><div class="${p.outOfStock?"muted":""}">${visual}</div><div class="flex flex-col justify-center"><p class="tag text-[#8E9A82]">${p.category}</p><h1 class="editorial mt-3 text-6xl">${p.name}</h1><p class="mt-6 text-sm leading-7">${p.type==="sticker"?"Part of our laptop sticker edit. Add any stickers you like — your best bundle price is applied automatically.":"Small piece, big personality. Curated for the everyday things you carry."}</p><p class="editorial mt-8 text-3xl">${p.type==="sticker"?"1 for ₹15 · 4 for ₹49 · 10 for ₹99":money(p.price)}</p>${p.outOfStock?'<div class="mt-8 inline-block self-start badge">OUT OF STOCK</div>':`<button class="btn-dark mt-8 self-start px-7 py-4 functional text-[10px] font-bold tracking-[.14em]" onclick="add('${p.id}')">ADD TO BAG</button>`}</div></div>`}
+    function add(id){let line=cart.find(x=>x.id===id);if(line)line.qty++;else cart.push({id,qty:1});save();toggleCart(true)}
+    function change(id,d){let x=cart.find(i=>i.id===id);if(!x)return;x.qty+=d;if(x.qty<1)cart=cart.filter(i=>i.id!==id);save()}
+    function save(){localStorage.setItem("curated-cart",JSON.stringify(cart));renderCart();if(document.getElementById("checkout").classList.contains("active"))renderCheckout()}
+    function stickerTotal(q){let best=Infinity, parts=[];for(let tens=0;tens<=Math.ceil(q/10);tens++)for(let fours=0;fours<=Math.ceil(q/4);fours++){let singles=Math.max(0,q-tens*10-fours*4), cost=tens*99+fours*49+singles*15;if(tens*10+fours*4+singles===q&&cost<best){best=cost;parts=[];if(tens)parts.push(`${tens} × 10 for ₹99`);if(fours)parts.push(`${fours} × 4 for ₹49`);if(singles)parts.push(`${singles} × 1 for ₹15`)}}return{total:best,parts:parts.join(" + ")}}
+    function renderCart(){let count=cart.reduce((a,x)=>a+x.qty,0), stickerQty=cart.filter(x=>products.find(p=>p.id===x.id).type==="sticker").reduce((a,x)=>a+x.qty,0), st=stickerTotal(stickerQty), normal=cart.filter(x=>products.find(p=>p.id===x.id).type!=="sticker").reduce((a,x)=>a+products.find(p=>p.id===x.id).price*x.qty,0);document.getElementById("cart-count").textContent=count;document.getElementById("cart-count").classList.toggle("hidden",!count);document.getElementById("cart-total").textContent=money(normal+(stickerQty?st.total:0));document.getElementById("bundle-note").textContent=stickerQty?`Sticker bundle: ${st.parts} = ${money(st.total)}`:"";document.getElementById("cart-items").innerHTML=cart.length?cart.map(x=>{let p=products.find(p=>p.id===x.id);const thumb=p.image?`<div class="card-img h-16 w-16 shrink-0"><img class="photo" src="${p.image}" alt="${p.name}"></div>`:`<div class="art h-16 w-16 shrink-0"><b class="text-[9px]">${p.type==="sticker"?p.category:p.name}</b></div>`;return `<div class="flex gap-3 border-b border-[#4A3428]/12 py-4">${thumb}<div class="flex-1"><p class="tag">${p.category}</p><p class="functional mt-1 text-[11px] font-bold">${p.name}</p><div class="mt-3 flex items-center justify-between"><div class="flex items-center gap-3"><button onclick="change('${p.id}',-1)" aria-label="Decrease quantity">−</button><span class="text-sm">${x.qty}</span><button onclick="change('${p.id}',1)" aria-label="Increase quantity">+</button></div><button class="tag text-[#C97C5D]" onclick="change('${p.id}',-99)">REMOVE</button></div></div></div>`}).join(""):`<p class="py-12 text-center text-sm">Your bag is waiting for its vibe.</p>`}
+    function toggleCart(open){document.getElementById("cart-overlay").classList.toggle("open",open);document.getElementById("cart-drawer").classList.toggle("open",open);renderCart()}
+    function proceedToCheckout(){if(!cart.length)return;toggleCart(false);go('checkout')}
+    function generateOrderId(){const chars="ABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789";let id="";for(let i=0;i<7;i++){id+=chars.charAt(Math.floor(Math.random()*chars.length))}return `CC-${id}`}
+    function renderCheckout(){const container=document.getElementById("checkout-container");if(!container)return;if(!cart.length){container.innerHTML=`<div class="col-span-full py-16 text-center border border-[#4A3428]/20 bg-[#F8F5EF] p-8"><h2 class="editorial text-4xl">Your bag is empty.</h2><p class="mt-3 text-sm">Add some stickers or keychains to place an order.</p><button class="btn-dark mt-6 px-7 py-4 functional text-[10px] font-bold tracking-[.14em]" onclick="go('shop')">EXPLORE COLLECTION</button></div>`;return}let stickerQty=cart.filter(x=>products.find(p=>p.id===x.id)?.type==="sticker").reduce((a,x)=>a+x.qty,0),st=stickerTotal(stickerQty),normal=cart.filter(x=>products.find(p=>p.id===x.id)?.type!=="sticker").reduce((a,x)=>a+(products.find(p=>p.id===x.id)?.price||0)*x.qty,0),grandTotal=normal+(stickerQty?st.total:0);const totalEl=document.getElementById("checkout-total"),noteEl=document.getElementById("checkout-bundle-note"),itemsEl=document.getElementById("checkout-items");if(totalEl)totalEl.textContent=money(grandTotal);if(noteEl)noteEl.textContent=stickerQty?`Sticker bundle applied: ${st.parts} = ${money(st.total)}`:"";if(itemsEl){itemsEl.innerHTML=cart.map(x=>{let p=products.find(i=>i.id===x.id);if(!p)return"";let thumb=p.image?`<div class="card-img h-14 w-14 shrink-0"><img class="photo" src="${p.image}" alt="${p.name}"></div>`:`<div class="art h-14 w-14 shrink-0"><b class="text-[8px]">${p.type==="sticker"?p.category:p.name}</b></div>`;let itemPrice=p.type==="sticker"?"Bundle Pricing":money(p.price*x.qty);return `<div class="flex items-center gap-3 border-b border-[#4A3428]/10 py-3">${thumb}<div class="flex-1 min-w-0"><p class="tag text-[9px] text-[#8E9A82]">${p.category}</p><p class="functional text-[12px] font-bold truncate">${p.name}</p><p class="text-xs text-[#4A3428]/70">Qty: ${x.qty}</p></div><span class="text-xs font-semibold functional">${itemPrice}</span></div>`}).join("")}}
+    function submitOrder(e){e.preventDefault();if(!cart.length){alert("Your bag is empty!");return go('shop')}const orderId=generateOrderId(),name=document.getElementById("checkout-name").value.trim(),email=document.getElementById("checkout-email").value.trim(),phone=document.getElementById("checkout-phone").value.trim(),addr1=document.getElementById("checkout-addr1").value.trim(),addr2=document.getElementById("checkout-addr2").value.trim(),addr3=document.getElementById("checkout-addr3").value.trim(),city=document.getElementById("checkout-city").value.trim(),state=document.getElementById("checkout-state").value.trim(),pin=document.getElementById("checkout-pin").value.trim(),note=document.getElementById("checkout-note").value.trim();const addressParts=[addr1,addr2,addr3,[city,state].filter(Boolean).join(", ")].filter(Boolean),deliveryBlock=addressParts.join("\n")+(pin?`\nPIN: ${pin}`:"");const keychainItems=cart.filter(x=>products.find(p=>p.id===x.id)?.type==="keychain"),stickerItems=cart.filter(x=>products.find(p=>p.id===x.id)?.type==="sticker");let orderSections=[];if(keychainItems.length){const lines=keychainItems.map(x=>{const p=products.find(i=>i.id===x.id);return `${p.name} × ${x.qty} — ₹${p.price*x.qty}`});orderSections.push(`KEYCHAINS\n${lines.join("\n")}`)}if(stickerItems.length){const stickerQty=stickerItems.reduce((a,x)=>a+x.qty,0),st=stickerTotal(stickerQty);const lines=stickerItems.map(x=>{const p=products.find(i=>i.id===x.id);return `${p.name} × ${x.qty}`});orderSections.push(`STICKERS\n${lines.join("\n")}`)}const stickerQty=stickerItems.reduce((a,x)=>a+x.qty,0),st=stickerTotal(stickerQty),normal=keychainItems.reduce((a,x)=>a+products.find(p=>p.id===x.id).price*x.qty,0),grandTotal=money(normal+(stickerQty?st.total:0));let msg=`Hi The Curated Co.! I'd like to place an order.\n\nORDER ID: ${orderId}\n\nCUSTOMER DETAILS\nName: ${name}\nEmail: ${email}\nPhone: ${phone}\n\nDELIVERY ADDRESS\n${deliveryBlock}\n\nORDER\n\n${orderSections.join("\n\n")}\n\nTOTAL: ${grandTotal}`;if(note){msg+=`\n\nORDER NOTE: ${note}`}msg+=`\n\nPlease confirm my order and share the payment details.\nThank you!`;openWhatsApp(msg)}
+    function openWhatsApp(text){window.open(`https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(text)}`,"_blank","noopener")}
+    function toggleSearch(open){document.getElementById("search-overlay").classList.toggle("open",open);if(open)setTimeout(()=>document.getElementById("search-input").focus(),20)}
+    function renderSearch(){let q=document.getElementById("search-input").value.trim().toLowerCase(),results=products.filter(p=>`${p.name} ${p.category}`.toLowerCase().includes(q));document.getElementById("search-results").innerHTML=q?(results.length?results.map(productCard).join(""):`<div class="col-span-full py-14 text-center"><h2 class="editorial text-4xl">Nothing here yet.</h2><p class="mt-3">Try curating something for yourself.</p><button class="btn-dark mt-6 px-5 py-3 functional text-[10px] font-bold tracking-[.1em]" onclick="toggleSearch(false);go('curating')">CURATING FOR YOU →</button></div>`):""}
+    function toggleMobile(){document.getElementById("mobile-menu").classList.toggle("hidden")}
+    document.getElementById("request-form").addEventListener("submit",e=>{e.preventDefault();let r=document.getElementById("request-text").value,c=document.getElementById("request-category").value,v=document.getElementById("request-vibe").value,n=document.getElementById("request-name").value,p=document.getElementById("request-phone").value;openWhatsApp(`Hello The Curated Co.!\n\nI'd like to curate something for me.\n\nCategory: ${c}\nRequest: ${r}\nVibe: ${v}\nName: ${n}\nPhone: ${p}\n\nPlease let me know the available options and final price.`)});
+    document.addEventListener("DOMContentLoaded",()=>{lucide.createIcons();renderShop();renderStickers();renderKeychains();renderCart();let route=location.hash.slice(1);if(["home","shop","stickers","keychains","curating","about","checkout"].includes(route))go(route)});
+  </script>
+ 
+</body></html>
